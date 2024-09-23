@@ -1,0 +1,112 @@
+{
+	"info": {
+		"_postman_id": "44c85338-336a-4402-979e-c6ce3c3d7360",
+		"name": "Onboarding application",
+		"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+		"_exporter_id": "38348066"
+	},
+	"item": [
+		{
+			"name": "Add User",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"name\": \"User1\",\r\n  \"email\": \"user1@gmail.com\",\r\n  \"password\": \"test1234\",\r\n  \"role\": \"Software Engineer\",\r\n  \"working\": \"ABC Company\",\r\n  \"experience\": \"7 years\",\r\n  \"location\": \"New York\",\r\n  \"type\": 0,\r\n  \"skills\": [{\r\n    \"name\": \"Photoshop\",\r\n    \"value\" : 7\r\n  },{\r\n    \"name\": \"Graphics\",\r\n    \"value\" : 5\r\n  },{\r\n    \"name\": \"Github\",\r\n    \"value\" : 9\r\n  },{\r\n    \"name\": \"Video Editing\",\r\n    \"value\" : 8\r\n  }]\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/user/register",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"user",
+						"register"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Login",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"body": {
+					"mode": "raw",
+					"raw": "{\r\n  \"email\": \"user1@gmail.com\",\r\n  \"password\": \"test1234\"\r\n}",
+					"options": {
+						"raw": {
+							"language": "json"
+						}
+					}
+				},
+				"url": {
+					"raw": "http://localhost:5000/api/user/login",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"user",
+						"login"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Add Analytics",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/analytics/save",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"analytics",
+						"save"
+					]
+				}
+			},
+			"response": []
+		},
+		{
+			"name": "Fetch Analytics",
+			"request": {
+				"method": "POST",
+				"header": [],
+				"url": {
+					"raw": "http://localhost:5000/api/analytics/save",
+					"protocol": "http",
+					"host": [
+						"localhost"
+					],
+					"port": "5000",
+					"path": [
+						"api",
+						"analytics",
+						"save"
+					]
+				}
+			},
+			"response": []
+		}
+	]
+}
