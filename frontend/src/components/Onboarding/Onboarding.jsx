@@ -54,14 +54,14 @@ const Onboarding = () => {
           title: "Stack Overflow Access",
           body: [
             {
-              text: "Stack Overflow ",
+              text: "IT@LBG Ticket - Stack Overflow",
               link: "https://stackoverflow.com",
             },
             {
-              text: "Needed for viewing engineering articles and asking questions.",
+              text: "When filling out this ticket, as jutification, input: 'As a Software Engineer, I will need access to Stack Overflow to view engineering articles and ask questions.'",
             },
             {
-              text: "Guide ",
+              text: "Stack Overflow Guide ",
               link: "https://stackoverflow.com",
             },
             {
@@ -82,7 +82,7 @@ const Onboarding = () => {
           title: "Local Admin",
           body: [
             {
-              text: "Admin Ticket ",
+              text: "IT@LBG Ticket - Admin Ticket ",
               link: "https://www.microsoft.com",
             },
           ],
@@ -93,21 +93,21 @@ const Onboarding = () => {
           title: "Remote access & Full VPN",
           body: [
             {
-              text: "VPN Ticket ",
+              text: "IT@LBG Ticket - Remote access & Full VPN ",
               link: "https://www.cisco.com",
             },
             {
-              text: "Raise this ticket for a Remote Access Account.",
+              text: "First, raise this ticket for a new 'Remote Access Account'.",
             },
             {
-              text: "Raise another for Remote Access Entitlements to get full VPN.",
+              text: "Second, raise the same ticket but for 'Remote Access Entitlements' to get full VPN.",
             },
             {
-              text: "Soft Token ",
+              text: "IT@LBG Ticket - RSA Soft Token ",
               link: "https://www.cisco.com",
             },
             {
-              text: "Request the soft token 24 hours after account creation.",
+              text: "Raise the soft token request 24 hours after your remote access account creation.",
             },
           ],
           completed: false,
@@ -117,11 +117,11 @@ const Onboarding = () => {
           title: "Digital Dev Tools",
           body: [
             {
-              text: "Dev Tools Guide",
+              text: "Digital Dev Tools Guide Process",
               link: "https://www.jetbrains.com",
             },
             {
-              text: "Dev Tools Ticket ",
+              text: "IT@LBG Ticket - Dev Tools",
               link: "https://www.jetbrains.com",
             },
           ],
@@ -132,7 +132,7 @@ const Onboarding = () => {
           title: "Access to Printers",
           body: [
             {
-              text: "Printing Access ",
+              text: "Printing Access Process",
               link: "https://www.hp.com",
             },
           ],
@@ -151,7 +151,7 @@ const Onboarding = () => {
               link: "https://git-scm.com",
             },
             {
-              text: "Follow the instructions to set up and test Git.",
+              text: "Follow the instructions above to set up and test Git on your local machine.",
             },
           ],
           completed: false,
@@ -168,11 +168,11 @@ const Onboarding = () => {
           title: "Git Repos Access",
           body: [
             {
-              text: "Repository ",
+              text: "SRE IA Application Repositories",
               link: "https://github.com",
             },
             {
-              text: "Request access to repositories from your team.",
+              text: "Ask team to give you access to the relevant repositories and access to push changes to the repositories.",
             },
           ],
           completed: false,
@@ -186,10 +186,10 @@ const Onboarding = () => {
               link: "https://www.servicenow.com",
             },
             {
-              text: "Check with your manager if ServiceNow is required for your role.",
+              text: "Confirm with your Manager/team if ServiceNow is required for your role.",
             },
             {
-              text: "Raise the ticket for relevant group access to view and raise change requests.",
+              text: "Raise ticket on IT@LBG  to be added to the relevant ServiceNow group access for your team to be able to view and raise change requests.",
             },
           ],
           completed: false,
@@ -203,7 +203,7 @@ const Onboarding = () => {
               link: "https://www.hotmail.com",
             },
             {
-              text: "Access and install additional tools for your role.",
+              text: "Access and install additional tools needed for your role.",
             },
           ],
           completed: false,
@@ -220,11 +220,11 @@ const Onboarding = () => {
           title: "Urban Code Deploy Processes Dashboard",
           body: [
             {
-              text: "Dashboard ",
+              text: "Urban Code Deploy Dashboard ",
               link: "https://www.ibm.com/cloud/urbancode",
             },
             {
-              text: "Check the dashboard for current activities.",
+              text: "Click the link to access the dashboard listing of current activities.",
             },
           ],
           completed: false,
@@ -234,11 +234,11 @@ const Onboarding = () => {
           title: "Absence Calendar",
           body: [
             {
-              text: "Calendar ",
+              text: "Absence Calendar registration",
               link: "https://www.google.com/calendar",
             },
             {
-              text: "Ask your manager to add you to the team's calendar.",
+              text: "Once registered, ask your manager to add you to your team's specific  absent calendar.",
             },
           ],
           completed: false,
@@ -248,11 +248,11 @@ const Onboarding = () => {
           title: "Jira and Confluence access",
           body: [
             {
-              text: "Jira/Confluence ",
+              text: "Jira and Confluence access",
               link: "https://www.atlassian.com/software/jira",
             },
             {
-              text: "Request access for tickets and team processes.",
+              text: "Ask to team to give you access to Jira and Confluence for tickets,stories and IA SRE processes etc.",
             },
           ],
           completed: false,
@@ -266,7 +266,7 @@ const Onboarding = () => {
               link: "https://www.jenkins.io",
             },
             {
-              text: "Login with your global username and password.",
+              text: "Login with your global username (can be found on workday) and password.",
             },
           ],
           completed: false,
@@ -276,7 +276,7 @@ const Onboarding = () => {
           title: "Teams",
           body: [
             {
-              text: "Join the relevant Teams chat and channels.",
+              text: "Ask the Manager/team to add you the relevant Teams chat and channels such as Daily Team Sync, IA SRE ALL, IA SRE - Ongoing Issues and MIP.ROBOTICS | Ops",
             },
           ],
           completed: false,
@@ -286,11 +286,11 @@ const Onboarding = () => {
           title: "Mailing List Request",
           body: [
             {
-              text: "Mailing List ",
+              text: "Send Email to IA SRE",
               link: "https://outlook.office.com",
             },
             {
-              text: "Request to be added to the required distribution lists.",
+              text: "Click the above link to request to be added to the required IASRE Distribution lists.",
             },
           ],
           completed: false,
