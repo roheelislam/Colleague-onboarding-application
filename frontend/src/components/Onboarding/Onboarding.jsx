@@ -32,7 +32,7 @@ const Onboarding = () => {
           title: "GitHub Enterprise",
           body: [
             {
-              text: "GitHub ",
+              text: "IT@LBG Ticket - GitHub",
               link: "https://github.com",
             },
           ],
@@ -43,7 +43,7 @@ const Onboarding = () => {
           title: "UrbanCode Deploy",
           body: [
             {
-              text: "UrbanCode ",
+              text: "IT@LBG Ticket - UrbanCode",
               link: "https://www.ibm.com/cloud/urbancode",
             },
           ],
