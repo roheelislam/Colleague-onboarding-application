@@ -11,6 +11,8 @@ import Zegocloud from "../assets/zegocloud.png";
 import styled from "styled-components";
 
 const Welcome = () => {
+  
+  // All data of cards of home page
   const welcomeCardsData = [
     {
       href: "https://github.com/",

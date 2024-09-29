@@ -31,8 +31,6 @@ module.exports.fetchData = async (req, res) => {
   try {
     const { userId } = req.body;
 
-    // console.log(req.body);
-
     const onboarding = await Onboarding.findOne({ userId: userId });
 
     if (!onboarding) {

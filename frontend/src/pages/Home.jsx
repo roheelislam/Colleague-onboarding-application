@@ -20,6 +20,7 @@ const Home = () => {
 
   const navigate = useNavigate();
 
+  // Logout function
   const handleLogout = () => {
     localStorage.removeItem("user");
     navigate("/login");

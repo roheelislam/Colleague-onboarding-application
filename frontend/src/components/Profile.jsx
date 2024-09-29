@@ -4,6 +4,8 @@ import ProfileImg from "../assets/profile.png";
 
 const Profile = () => {
   const [user, setuser] = useState(null);
+
+  // Fetch profile info when page load
   useEffect(() => {
     const data = localStorage.getItem("user");
     const user = JSON.parse(data);

@@ -3,7 +3,6 @@ import RadialBarChart from "./Analytics/RadialBarChart";
 import WorkingFormat from "./Analytics/WorkingFormat";
 import axios from "axios";
 import { LuClipboardList } from "react-icons/lu";
-import { LuCalendarCheck } from "react-icons/lu";
 
 import { TbProgressCheck } from "react-icons/tb";
 
@@ -14,6 +13,7 @@ const Analytics = () => {
 
   const COLORS = ["#06a039", "#FF5733", "#FF8800"];
 
+  // fetch all analytics data from db
   const handleFetchDataDB = async () => {
     try {
       const user = JSON.parse(localStorage.getItem("user"));
@@ -37,8 +37,6 @@ const Analytics = () => {
   useEffect(() => {
     handleFetchDataDB();
   }, []);
-
-  const [user, setuser] = useState(null);
 
   useEffect(() => {
     const data = localStorage.getItem("user");

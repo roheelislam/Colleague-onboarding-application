@@ -1,6 +1,8 @@
 import React, { useState } from "react";
 import { FaMinus, FaPlus } from "react-icons/fa";
 
+// Single Task Component
+
 const Task = ({ sublist, task, onToggle }) => {
   const [isopen, setisopen] = useState(false);
 

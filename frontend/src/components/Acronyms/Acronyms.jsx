@@ -34,15 +34,13 @@ const Analytics = () => {
     });
   };
 
+  // Function to create a new acronym
   const createItem = async (e) => {
     e.preventDefault();
     try {
       const { data } = await axios.post(API_URL, { ...newItem });
-      // return response.data;
 
       if (data.status) {
-        // const item = data.item;
-        // setItems([...items, item]);
         setNewItem({ title: "", abbreviation: "", description: "" }); // Clear the form
         alert("Record added successfully");
       }
@@ -54,6 +52,8 @@ const Analytics = () => {
       console.error("Error creating item", error);
     }
   };
+
+  // Function to update a existing acronym data
   const updateItem = async (e) => {
     console.log(newItem);
     e.preventDefault();
@@ -76,6 +76,8 @@ const Analytics = () => {
       console.error("Error creating item", error);
     }
   };
+
+  // Function to delete a existing acronym data
   const deleteItem = async (item) => {
     try {
       const { data } = await axios.delete(`${API_URL}/${item._id}`);
@@ -93,6 +95,7 @@ const Analytics = () => {
     }
   };
 
+  // Fetching all acronyms data
   const getItems = async (title) => {
     try {
       if (!title) {

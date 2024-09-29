@@ -1,24 +1,13 @@
 import React, { useState } from "react";
 import Task from "./Task";
 
+// Section components which contains many tasks
+
 const Section = ({ sublist, onTaskToggle }) => {
   const completedTasks = sublist.tasks.filter((task) => task.completed).length;
   const progress = (completedTasks / sublist.tasks.length) * 100;
 
   return (
-    // <div>
-    //   <h3>{sublist.name}</h3>
-    //   <div>
-    //     <div style={{ width: "100%", backgroundColor: "#e0e0df" }}>
-    //       <div style={{ width: `${progress}%`, backgroundColor: "#76c7c0" }}>
-    //         {progress.toFixed(2)}%
-    //       </div>
-    //     </div>
-    //   </div>
-    //   {sublist.tasks.map((task) => (
-    //     <Task key={task.id} task={task} onToggle={onTaskToggle} />
-    //   ))}
-    // </div>
     <section className="checklist">
       <div className="flex">
         <span

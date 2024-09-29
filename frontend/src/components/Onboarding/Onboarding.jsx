@@ -7,6 +7,7 @@ const Onboarding = () => {
   const [engineer, setengineer] = useState(false);
   const [data, setdata] = useState([]);
 
+  // All existing tasks which will mark when we click on existing button
   const existingdata = [
     "11",
     "12",
@@ -21,6 +22,7 @@ const Onboarding = () => {
     "55",
   ];
 
+  // All date of sublists and tasks
   const [sublists, setSublists] = useState([
     {
       id: 1,
@@ -297,8 +299,94 @@ const Onboarding = () => {
         },
       ],
     },
+    {
+      id: 5,
+      name: "Environment Access / Training",
+      style: "#f1b51f",
+      tasks: [
+        {
+          id: 1,
+          title: "Pluralsight",
+          body: [
+            {
+              text: "Pluralsight access",
+              link: "https://www.pluralsight.com",
+            },
+            {
+              text: "Link to Pluralsight page on SharePoint to login or register for new users for extra training courses",
+            },
+          ],
+          completed: false,
+        },
+        {
+          id: 2,
+          title: "Percipio (code academy)",
+          body: [
+            {
+              text: "IT@LBG Ticket for Percipio",
+              link: "https://lbg.service-now.com/it_lbg?id=sc_cat_item&table=sc_cat_item&sys_id=3488d61e1bcd3150304f3f56464bcb7e",
+            },
+            {
+              text: "Percipio website",
+              link: "https://www.percipio.com",
+            },
+            {
+              text: "Percipio website",
+              link: "https://www.percipio.com",
+            },
+            {
+              text: "Link to Percipio website",
+            },
+          ],
+          completed: false,
+        },
+        {
+          id: 3,
+          title: "Time to grow",
+          body: [
+            {
+              text: "Time to grow",
+              link: "",
+            },
+            {
+              text: "Access to log training hours",
+            },
+          ],
+          completed: false,
+        },
+        {
+          id: 4,
+          title: "CAT Confluence",
+          body: [
+            {
+              text: "Links to ways of working approaches and information about the CAT team and processes on Confluence",
+            },
+            {
+              text: "CAT Confluence pages",
+              link: "https://www.atlassian.com/software/confluence",
+            },
+          ],
+          completed: false,
+        },
+        {
+          id: 5,
+          title: "Acrolist",
+          body: [
+            {
+              text: "Acrolist",
+              link: "https://www.powerbi.com",
+            },
+            {
+              text: "View and add LBG acronyms. To add new Acronyms, you must join the Acrolist channel on Viva Engage",
+            },
+          ],
+          completed: false,
+        },
+      ],
+    },
   ]);
 
+  // Function to fetch all tasks data when page load
   const handleFetchDataDB = async () => {
     try {
       const user = JSON.parse(localStorage.getItem("user"));
@@ -315,6 +403,8 @@ const Onboarding = () => {
       return [];
     }
   };
+
+  // Functiion to save all tasks array data when any changes occur
   const handleSaveDataDB = async (progress) => {
     try {
       const user = JSON.parse(localStorage.getItem("user"));
@@ -333,6 +423,7 @@ const Onboarding = () => {
     });
   }, []);
 
+  // function to convert all tasks data into a Array format of ids to save data into db
   const handleSaveData = (sublists) => {
     const savedata = [];
     sublists.map((sublist) => {
@@ -363,6 +454,7 @@ const Onboarding = () => {
     setSublists(updatedlist);
   };
 
+  // function to toogle existing engineer
   const handleEngineerChange = async (e) => {
     setengineer(e.target.checked);
 
@@ -388,6 +480,7 @@ const Onboarding = () => {
     }
   };
 
+  // function to reset all progress
   const handleReset = () => {
     let updatedlist = sublists.map((sublist) => {
       const updatedTasks = sublist.tasks.map((task) => {
@@ -396,10 +489,12 @@ const Onboarding = () => {
       return { ...sublist, tasks: updatedTasks };
     });
 
+    setengineer(false);
     handleSaveData(updatedlist);
     setSublists(updatedlist);
   };
 
+  // function to toggle task status 
   const handleTaskToggle = (sublistId, taskId) => {
     const updatedSublists = sublists.map((sublist) => {
       if (sublist.id === sublistId) {
@@ -417,27 +512,21 @@ const Onboarding = () => {
     setSublists(updatedSublists);
   };
 
+  // Function to calculate total number of tasks
   const totalTasks = sublists.reduce(
     (acc, sublist) => acc + sublist.tasks.length,
     0
   );
+
+  // Function to calculate total number of marked tasks
   const completedTasks = sublists.reduce(
     (acc, sublist) =>
       acc + sublist.tasks.filter((task) => task.completed).length,
     0
   );
+
+  // Function to calculate individual section progress
   const parentProgress = (completedTasks / totalTasks) * 100;
-
-  // useEffect(() => {
-  //   const data = localStorage.getItem("user");
-  //   const user = JSON.parse(data);
-  //   console.log(user);
-
-  //   if (user.type) {
-  //     setengineer(user.type);
-  //     // handleEngineerChange();
-  //   }
-  // }, []);
 
   return (
     <OnboardingStyle>

@@ -26,6 +26,7 @@ const Login = () => {
   const [loading, setLoading] = useState(false); // Add loading state
   const navigate = useNavigate();
 
+  // function to handle login functionality
   const loginHandler = async () => {
     try {
       const { email, password } = state;
