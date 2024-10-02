@@ -9,6 +9,7 @@ import Profile from "../components/Profile";
 import { useNavigate } from "react-router-dom";
 import Onboarding from "../components/Onboarding/Onboarding";
 import { CgLoadbarDoc } from "react-icons/cg";
+import React from "react";
 
 import Analytics from "../components/Analytics";
 

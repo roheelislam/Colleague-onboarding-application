@@ -9,7 +9,7 @@ import { MdDelete } from "react-icons/md";
 
 import { FaPlus } from "react-icons/fa";
 
-const Analytics = () => {
+const Acronyms = () => {
   const API_URL = "http://localhost:5000/api/acronym";
 
   const [modal, setmodal] = useState(false);
@@ -317,4 +317,4 @@ const Analytics = () => {
   );
 };
 
-export default Analytics;
+export default Acronyms;

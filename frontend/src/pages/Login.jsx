@@ -105,7 +105,7 @@ const Login = () => {
               </Form.Group>
               <Form.Group
                 className="mb-3"
-                controlId="exampleForm.ControlInput1"
+                controlId="exampleForm.ControlInput2"
               >
                 <Form.Label className="labelStyle">Password</Form.Label>
                 <Form.Control

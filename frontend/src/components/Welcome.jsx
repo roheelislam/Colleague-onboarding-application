@@ -11,7 +11,6 @@ import Zegocloud from "../assets/zegocloud.png";
 import styled from "styled-components";
 
 const Welcome = () => {
-  
   // All data of cards of home page
   const welcomeCardsData = [
     {
@@ -83,7 +82,6 @@ const Welcome = () => {
     <div id="default_elements" className="p-4 bg-[#191919] text-white h-full">
       <div className="intro_title border-b border-whitep p-2">
         <h1 className="text-white text-center text-[25px] ">
-          {" "}
           Welcome to Colleague Onboarding Application
         </h1>
       </div>
@@ -109,6 +107,7 @@ const Welcome = () => {
             >
               <img
                 src={card.imgSrc}
+                alt={card.imgAlt}
                 className=" h-full m-auto w-[80%] p-4 object-contain "
               />
               <div className="description absolute top-0 left-0 w-full h-full text-center text-white p-4 ">
