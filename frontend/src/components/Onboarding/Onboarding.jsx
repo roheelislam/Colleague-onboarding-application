@@ -356,13 +356,13 @@ const Onboarding = () => {
         },
         {
           id: 4,
-          title: "CAT Confluence",
+          title: "SRE Confluence",
           body: [
             {
-              text: "Links to ways of working approaches and information about the CAT team and processes on Confluence",
+              text: "Links to ways of working approaches and information about the SRE team and processes on Confluence",
             },
             {
-              text: "CAT Confluence pages",
+              text: "SRE Confluence pages",
               link: "https://www.atlassian.com/software/confluence",
             },
           ],
