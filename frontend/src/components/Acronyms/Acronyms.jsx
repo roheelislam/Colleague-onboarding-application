@@ -286,11 +286,7 @@ const Acronyms = () => {
           </div>
           <div className="bg-[#dde1e5b3]  p-2 rounded-lg">
             <span className="font-bold">Description :</span>
-            <span>
-              {" "}
-              {item?.abbreviation}
-              {item?.description}
-            </span>
+            <span> {item?.description}</span>
           </div>
           {/* <div className="w-full grid grid-cols-2 gap-2">
             <button
