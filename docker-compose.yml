@@ -1,0 +1,35 @@
+services:
+  mongo:
+    image: mongo:7
+    volumes:
+      - mongodata:/data/db
+    healthcheck:
+      test: ["CMD", "mongosh", "--eval", "db.adminCommand('ping')"]
+      interval: 5s
+      timeout: 3s
+      retries: 5
+
+  colleague-onboarding:
+    build:
+      context: ./backend
+    ports:
+      - "5001:5001"
+    environment:
+      PORT: 5001
+      MONGO_URL: mongodb://mongo:27017/colleague-onboarding
+    depends_on:
+      mongo:
+        condition: service_healthy
+    restart: unless-stopped
+    networks:
+      - default
+      - sentinel
+
+volumes:
+  mongodata:
+
+networks:
+  default: {}
+  sentinel:
+    external: true
+    name: ${SENTINEL_NETWORK:-sentinel-ai-new_default}
